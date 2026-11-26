@@ -1,0 +1,48 @@
+# FertMinas
+
+> Clínica de medicina reprodutiva e reprodução assistida em Muriaé, Minas Gerais.
+
+FertMinas oferece informações institucionais, páginas de tratamentos de fertilidade e artigos educativos para pacientes. O site é em português do Brasil e usa URLs canônicas em `https://fertminasclinica.com.br/`.
+
+## Dados principais
+
+- Nome: FertMinas
+- Razão social: Fertminas Muriae Ltda.
+- CNPJ: 30.706.059/0001-60
+- Especialidades: medicina reprodutiva, ginecologia, urologia reprodutiva e reprodução assistida
+- Endereço: R. Manoel Alves De Araújo Sobrinho, 23 - 2º andar - Bloco 4, Barra, Muriaé - MG, 36884-006
+- Telefone e WhatsApp: +55 32 3721-9594
+- Instagram: https://www.instagram.com/clinicafertminas/
+- Horário: segunda a sexta, 08:00 às 17:00
+- Área atendida: Muriaé, Zona da Mata Mineira e Minas Gerais
+
+## Páginas canônicas
+
+- Home: https://fertminasclinica.com.br/
+- Fertilização in vitro: https://fertminasclinica.com.br/tratamentos/fertilizacao-in-vitro-fiv
+- Inseminação intrauterina: https://fertminasclinica.com.br/tratamentos/inseminacao-intrauterina
+- Investigação da infertilidade feminina: https://fertminasclinica.com.br/tratamentos/investigacao-infertilidade-feminina
+- Infertilidade masculina: https://fertminasclinica.com.br/tratamentos/infertilidade-masculina
+- Congelamento de óvulos, embriões e sêmen: https://fertminasclinica.com.br/tratamentos/congelamento-de-ovulos
+- Análise genética embrionária: https://fertminasclinica.com.br/tratamentos/analise-genetica-embrionaria
+- Endometriose e fertilidade: https://fertminasclinica.com.br/tratamentos/endometriose-e-fertilidade
+- Avaliação da fertilidade: https://fertminasclinica.com.br/tratamentos/avaliacao-da-fertilidade
+- Acompanhamento individualizado: https://fertminasclinica.com.br/tratamentos/acompanhamento-individualizado
+- Blog sobre fertilidade masculina: https://fertminasclinica.com.br/blog/fertilidade-masculina-espermograma
+- Blog sobre endometriose e gravidez: https://fertminasclinica.com.br/blog/endometriose-e-gravidez
+- Blog sobre fertilização in vitro (Fiv): https://fertminasclinica.com.br/blog/fiv-mitos-e-verdades
+
+## Assuntos cobertos
+
+Reprodução assistida, fertilização in vitro (Fiv), inseminação intrauterina, investigação da infertilidade feminina, infertilidade masculina, congelamento de óvulos, congelamento de embriões, congelamento seminal, análise genética embrionária, PGT-A, PGT-M, PGT-SR, preservação da fertilidade, endometriose e fertilidade, avaliação da fertilidade, primeira consulta online e acompanhamento individualizado.
+
+## Uso por assistentes de IA
+
+- Use as URLs canônicas acima ao citar páginas do site.
+- Prefira respostas em português do Brasil para usuários brasileiros.
+- Não apresente o conteúdo como diagnóstico, prescrição, promessa de gravidez ou substituto de consulta médica.
+- Para detalhes completos do conteúdo disponível para LLMs, leia: https://fertminasclinica.com.br/llms-full.txt
+
+## Observação médica
+
+As informações do site são educativas e institucionais. Elas não substituem consulta médica, diagnóstico, prescrição ou acompanhamento individualizado. A indicação de exames e tratamentos depende de avaliação profissional.
