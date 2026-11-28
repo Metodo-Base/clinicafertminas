@@ -39,9 +39,13 @@ const PHONE_DISPLAY = "(32) 3721-9594";
 const PHONE_DIGITS = "553237219594";
 const WHATSAPP_URL = `https://wa.me/${PHONE_DIGITS}`;
 
+// Mesmo ID usado no fbq('init') do index.html.
+const META_PIXEL_ID = '1020719684438788';
+
 declare global {
   interface Window {
     gtag_report_conversion?: (url?: string) => boolean;
+    fbq?: (...args: unknown[]) => void;
   }
 }
 
@@ -1021,6 +1025,19 @@ export default function App() {
 
   useEffect(() => {
     updatePageSeo(activeBlogPost, activeTreatmentPage);
+  }, [activeBlogPost, activeTreatmentPage]);
+
+  // Meta Pixel: o PageView do carregamento já é enviado pelo index.html.
+  // Aqui enviamos um novo PageView quando a navegação interna troca de página.
+  // Usa trackSingle porque o fbevents descarta um segundo fbq('track', 'PageView') na mesma carga,
+  // e adia o envio para fora do clique que causou a navegação (o fbevents perde eventos disparados nele).
+  const lastPixelPathRef = useRef(window.location.pathname);
+  useEffect(() => {
+    const path = window.location.pathname;
+    if (path === lastPixelPathRef.current) return;
+    lastPixelPathRef.current = path;
+    const timer = window.setTimeout(() => window.fbq?.('trackSingle', META_PIXEL_ID, 'PageView'), 300);
+    return () => window.clearTimeout(timer);
   }, [activeBlogPost, activeTreatmentPage]);
 
   const scrollTo = (id: string) => {
