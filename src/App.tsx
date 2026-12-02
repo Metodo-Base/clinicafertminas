@@ -37,7 +37,9 @@ import {
 
 const PHONE_DISPLAY = "(32) 3721-9594";
 const PHONE_DIGITS = "553237219594";
-const WHATSAPP_URL = `https://wa.me/${PHONE_DIGITS}`;
+// Mensagem que já aparece digitada quando o visitante abre o WhatsApp por um botão do site.
+const WHATSAPP_MESSAGE = "Olá! Vim pelo site da FertMinas e gostaria de agendar uma consulta.";
+const WHATSAPP_URL = `https://wa.me/${PHONE_DIGITS}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 
 // Mesmo ID usado no fbq('init') do index.html.
 const META_PIXEL_ID = '1020719684438788';
