@@ -346,4 +346,39 @@ for (const post of posts) {
   writeRoute(path.slice(1), html);
 }
 
-console.log(`SEO prerender generated ${treatments.length + posts.length} route files.`);
+// Página de links da bio do Instagram: fora do Google (noindex) e sem schema da clínica.
+{
+  const linksUrl = `${siteUrl}/links`;
+  const linksTitle = 'FertMinas | Links';
+  const linksDescription = 'WhatsApp, site, avaliação e localização da FertMinas em Muriaé/MG.';
+  const linksHtml = baseHtml
+    .replace(/<title>.*?<\/title>/s, `<title>${linksTitle}</title>`)
+    .replace(/<meta name="description" content=".*?" \/>/s, `<meta name="description" content="${linksDescription}" />`)
+    .replace(/<meta name="robots" content=".*?" \/>/s, '<meta name="robots" content="noindex, follow" />')
+    .replace(/<link rel="canonical" href=".*?" \/>/s, `<link rel="canonical" href="${linksUrl}" />`)
+    .replace(/<meta property="og:url" content=".*?" \/>/s, `<meta property="og:url" content="${linksUrl}" />`)
+    .replace(/<meta property="og:title" content=".*?" \/>/s, `<meta property="og:title" content="${linksTitle}" />`)
+    .replace(/<meta property="og:description" content=".*?" \/>/s, `<meta property="og:description" content="${linksDescription}" />`)
+    .replace(/<meta name="twitter:url" content=".*?" \/>/s, `<meta name="twitter:url" content="${linksUrl}" />`)
+    .replace(/<meta name="twitter:title" content=".*?" \/>/s, `<meta name="twitter:title" content="${linksTitle}" />`)
+    .replace(/<meta name="twitter:description" content=".*?" \/>/s, `<meta name="twitter:description" content="${linksDescription}" />`)
+    .replace(/\s*<script id="fertminas-page-schema" type="application\/ld\+json">.*?<\/script>\s*/s, '\n')
+    .replace(/<\/head>/, '    <link rel="preload" as="image" href="/links/fundo.webp" />\n  </head>')
+    .replace(
+      /<noscript id="seo-static-content">[\s\S]*?<\/noscript>/,
+      () => `<noscript id="seo-static-content">
+      <main>
+        <h1>FertMinas - Links</h1>
+        <ul>
+          <li><a href="https://wa.me/553237219594">WhatsApp</a></li>
+          <li><a href="/">Site da FertMinas</a></li>
+          <li><a href="https://g.page/r/Ca82oEo0MIlTEAI/review">Avalie sua experiência</a></li>
+          <li><a href="https://instagram.com/clinicafertminas">Instagram</a></li>
+        </ul>
+      </main>
+    </noscript>`
+    );
+  writeRoute('links', linksHtml);
+}
+
+console.log(`SEO prerender generated ${treatments.length + posts.length + 1} route files.`);
